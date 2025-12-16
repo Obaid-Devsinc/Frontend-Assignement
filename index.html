@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frontend Assignment</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Goggle Font CDN -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bruno+Ace&display=swap" rel="stylesheet">
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+
+<body class="font-[Poppins]">
+
+  <!-- __________Hero Section___________ -->
+  <section class="hero_img h-[68vh] md:h-[90vh] w-full text-white">
+
+    <nav class="w-full h-20 flex justify-evenly items-center px-4 md:px-10 relative">
+        <!-- Logo -->
+        <div class="flex items-center gap-2">
+          <div
+            class="w-8 h-8 rounded-full bg-gradient-to-r from-pink-600 to-purple-600 flex items-center justify-center text-white font-bold">
+            C
+          </div>
+          <span class="text-xl font-semibold bruno">
+            Colla<span class="text-pink-500">bid</span>
+          </span>
+        </div>
+
+       <!-- Desktop Menu -->
+       <ul class="hidden md:flex items-center gap-6 font-medium text-sm">
+        <li>HOME</li>
+        <li>ARTISTS</li>
+        <li>EVENTS</li>
+        <li>LOGIN</li>
+        <li>REGISTER</li>
+      </ul>
+
+      <!-- Mobile Menu Button -->
+      <button id="menuBtn" class="flex gap-2 items-center">
+        <i class="fa fa-bars text-sm"></i>
+        <p class="text-sm font-medium">MENU</p>
+      </button>
+
+      <!-- Mobile Dropdown -->
+      <div id="mobileMenu" class="absolute top-20 left-0 w-full bg-white shadow-md text-black md:hidden">
+        <ul class="flex flex-col items-center gap-4 py-6 font-medium text-sm">
+          <li>HOME</li>
+          <li>ARTISTS</li>
+          <li>EVENTS</li>
+          <li>LOGIN</li>
+          <li>REGISTER</li>
+        </ul>
+      </div>
+
+    </nav>
+
+    <!-- Hero content -->
+    <main class="h-[80%] flex justify-center">
+      <div class="flex items-center md:w-[70%]">
+        <div class="flex items-center md:items-start flex-col gap-4">
+          <h1 class="text-4xl md:text-6xl font-semibold">FIND & HIRE</h1>
+          <h1 class="text-4xl md:text-6xl font-semibold">ARTIST FROM</h1>
+          <h3 class="text-lg sm:text-xl md:text-2xl font-medium">America's Largest Talent Platforme</h3>
+          <div class="flex flex-col md:flex-row gap-3">
+            <div
+              class="bg-blue-950 w-[250px] md:w-[190px] p-3 sm:p-[0.55rem] text-white rounded-full text-[0.8rem] text-center font-medium">
+              <span class="text-pink-500">REGISTER</span> AS AN
+              ARTIST
+            </div>
+            <div
+              class="bg-blue-950 w-[250px] md:w-[130px] p-3 sm:p-[0.55rem] text-white rounded-full text-[0.75rem] text-center font-medium">
+              <span class="text-pink-500">FIND</span> ARTIST
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </section>
+
+  <!-- _______Latest Jobs Section________ -->
+  <section class="h-auto py-8 flex justify-center items-center">
+    <div class="w-[95%] xl:w-[75%] h-full flex flex-col lg:flex-row gap-4 lg:gap-0">
+      <div class="w-full lg:w-[70%] space-y-16 md:space-y-7">
+        <div class="h-[50px] w-full flex flex-col md:flex-row">
+          <div class="w-full md:w-[30%] h-full flex justify-center">
+            <div
+              class="w-[90%] h-[90%] p-2 text-white bg-gradient-to-r from-pink-800 to-purple-900 flex justify-center items-center">
+              <h1 class="text-xl font-semibold">LATEST JOBS</h1>
+            </div>
+          </div>
+          <div class="w-full md:w-[70%] h-full">
+            <!-- Job category Tabs -->
+            <div
+              class="h-auto md:h-11 w-full border-b border-gray-200 flex flex-wrap justify-center items-center gap-3 md:gap-10 text-sm text-gray-700 font-medium">
+              <p class="relative py-3 hover:text-purple-950 cursor-pointer group">
+                All
+                <span
+                  class="absolute bottom-0 left-0 w-full h-0.5 bg-purple-950 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300"></span>
+              </p>
+              <p class="relative py-3 hover:text-purple-950 cursor-pointer group">
+                Singers
+                <span
+                  class="absolute bottom-0 left-0 w-full h-0.5 bg-purple-950 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300"></span>
+              </p>
+              <p class="relative py-3 hover:text-purple-950 cursor-pointer group">
+                Musicians
+                <span
+                  class="absolute bottom-0 left-0 w-full h-0.5 bg-purple-950 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300"></span>
+              </p>
+              <p class="relative py-3 hover:text-purple-950 cursor-pointer group">
+                Djs
+                <span
+                  class="absolute bottom-0 left-0 w-full h-0.5 bg-purple-950 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300"></span>
+              </p>
+              <p class="relative py-3 hover:text-purple-950 cursor-pointer group">
+                Actors
+                <span
+                  class="absolute bottom-0 left-0 w-full h-0.5 bg-purple-950 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300"></span>
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Job cards -->
+        <div class="h-auto lg:h-[250px] w-full flex gap-3 flex-wrap justify-around">
+
+          <!-- Job card 1 -->
+          <div
+            class="w-[90%] sm:w-[210px] h-[200px] border border-gray-500 rounded-sm flex flex-col items-center gap-2">
+            <div class="w-full px-4 py-2 text-sm bg-pink-700 text-white">
+              <h1>Singer required for our upcoming event</h1>
+            </div>
+            <div class="text-xs w-[70%] space-y-2 text-gray-700 font-medium">
+              <p>Gender: Female</p>
+              <p>Age Required: 20 - 25</p>
+              <p>Loaction: Los Vegas</p>
+              <p>Posted on: 23 feb 2018</p>
+              <div class="flex justify-center">
+                <button
+                  class="bg-purple-950 w-[100px] p-[0.4rem] text-white rounded-full text-[0.8rem] text-center font-semibold">
+                  VIEW JOB
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Job card 2 -->
+          <div
+            class="w-[90%] sm:w-[210px] h-[200px] border border-gray-500 rounded-sm flex flex-col items-center gap-2">
+            <div class="w-full px-4 py-2 text-sm bg-purple-950 text-white">
+              <h1>Singer required for our upcoming event</h1>
+            </div>
+            <div class="text-xs w-[70%] space-y-2 text-gray-700 font-medium">
+              <p>Gender: Female</p>
+              <p>Age Required: 20 - 25</p>
+              <p>Loaction: Los Vegas</p>
+              <p>Posted on: 23 feb 2018</p>
+              <div class="flex justify-center">
+                <button
+                  class="bg-pink-700 w-[100px] p-[0.4rem] text-white rounded-full text-[0.8rem] text-center font-semibold">
+                  VIEW JOB
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Job card 3 -->
+          <div
+            class="w-[90%] sm:w-[210px] h-[200px] border border-gray-500 rounded-sm flex flex-col items-center gap-2">
+            <div class="w-full px-4 py-2 text-sm bg-pink-700 text-white">
+              <h1>Singer required for our upcoming event</h1>
+            </div>
+            <div class="text-xs w-[70%] space-y-2 text-gray-700 font-medium">
+              <p>Gender: Female</p>
+              <p>Age Required: 20 - 25</p>
+              <p>Loaction: Los Vegas</p>
+              <p>Posted on: 23 feb 2018</p>
+              <div class="flex justify-center">
+                <button
+                  class="bg-purple-950 w-[100px] p-[0.4rem] text-white rounded-full text-[0.8rem] text-center font-semibold">
+                  VIEW JOB
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Features Artist -->
+      <div class="w-full lg:w-[25%] flex justify-center">
+        <div class="w-[90%] lg:w-[230px] h-[330px] text-white bg-gradient-to-r from-pink-800 to-purple-900">
+          <div class="p-2 border-b border-gray-600 text-center">
+            <h1 class="text-xl font-semibold">FEATURED ARTIST</h1>
+          </div>
+          <div class="flex flex-col items-center mt-3 text-xs font-medium">
+
+            <div class="w-[60px] h-[60px] rounded-full overflow-hidden border-2 border-purple-900">
+              <img src="./images/obaid.jpg" alt="Obaid">
+            </div>
+            <div class="space-y-2">
+              <h3 class="text-base mt-2">Obaid Ali Siddiqui</h3>
+              <p class="border-b border-gray-600 w-[140px] text-center">Gender: Male</p>
+              <p class="border-b border-gray-600 w-[140px] text-center">Age: 22</p>
+              <p class="border-b border-gray-600 w-[140px] text-center">Gender: Male</p>
+              <p class="border-b border-gray-600 w-[140px] text-center">From: Lahore, Pk</p>
+              <p class="text-center">Skills: SE</p>
+            </div>
+            <button
+              class="bg-white w-[130px] p-[0.3rem] text-purple-950 rounded-full text-[0.8rem] text-center font-semibold mt-3">
+              HIRE THE ARTIST
+            </button>
+          </div>
+          <div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- __________Branding Section_________ -->
+  <section class="h-[35vh] sm:h-[40vh] flex justify-center bg-gradient-to-r from-pink-800 to-purple-900 text-white">
+    <div class="flex flex-col justify-center items-center gap-2">
+      <h1 class="text-2xl text-center sm:text-3xl md:text-4xl font-semibold">MONETIZE YOURSELF AS AN ARTIST</h1>
+      <h3 class="text-lg sm:text-xl md:text-2xl">by adding your excellence skills</h3>
+      <div
+        class="bg-blue-950 w-[190px] p-[0.55rem] text-white rounded-full text-[0.8rem] text-center font-semibold mt-4">
+        <span class="text-pink-500">REGISTER</span> AS AN
+        ARTIST
+      </div>
+    </div>
+  </section>
+
+  <!-- _______Upcoming Projects Section______ -->
+  <section class="h-auto w-full flex justify-center items-center py-10">
+
+    <div class="w-[95%] md:w-3/4 flex flex-col items-center gap-8">
+      <h1 class="text-2xl sm:text-3xl md:text-4xl font-medium text-center"><span class="text-pink-800">UPCOMING</span>
+        <span class="text-purple-950">PROJECTS</span>
+      </h1>
+
+      <div class="w-full h-full">
+        <!-- Project Tabs -->
+        <div
+          class="h-auto md:h-11 w-full border-b border-gray-200 flex flex-wrap justify-center items-center gap-3 md:gap-10 text-sm text-gray-700 font-medium">
+          <p class="relative py-3 hover:text-purple-950 cursor-pointer group">
+            All
+            <span
+              class="absolute bottom-0 left-0 w-full h-0.5 bg-purple-950 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300"></span>
+          </p>
+          <p class="relative py-3 hover:text-purple-950 cursor-pointer group">
+            Movies
+            <span
+              class="absolute bottom-0 left-0 w-full h-0.5 bg-purple-950 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300"></span>
+          </p>
+          <p class="relative py-3 hover:text-purple-950 cursor-pointer group">
+            Dancing Shows
+            <span
+              class="absolute bottom-0 left-0 w-full h-0.5 bg-purple-950 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300"></span>
+          </p>
+          <p class="relative py-3 hover:text-purple-950 cursor-pointer group">
+            Singing Shows
+            <span
+              class="absolute bottom-0 left-0 w-full h-0.5 bg-purple-950 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300"></span>
+          </p>
+        </div>
+
+        <!-- Projects card -->
+        <div class="w-full mt-6 flex flex-wrap justify-around items-center gap-4">
+
+          <!-- Project card 1 -->
+          <div class="w-[90%] sm:w-[200px] h-[280px] rounded-sm">
+            <div class="h-[75%]">
+              <img class="w-full h-full" src="./images/poster.jpeg" alt="Poster">
+            </div>
+            <div class="h-[25%] text-[0.8rem] p-2 pl-3 text-white
+            bg-gradient-to-r from-pink-700 to-purple-900">
+              <h1>Skyline</h1>
+              <p>Location: New York</p>
+              <p>Shooting: 28 Feb, 2025</p>
+            </div>
+          </div>
+
+          <!-- Project card 2 -->
+          <div class="w-[90%] sm:w-[200px] h-[280px] rounded-sm">
+            <div class="h-[75%]">
+              <img class="w-full h-full" src="./images/poster.jpeg" alt="Poster">
+            </div>
+            <div class="h-[25%] text-[0.8rem] p-2 pl-3 text-white
+            bg-gradient-to-r from-pink-700 to-purple-900">
+              <h1>Skyline</h1>
+              <p>Location: New York</p>
+              <p>Shooting: 28 Feb, 2025</p>
+            </div>
+          </div>
+
+          <!-- Project card 3 -->
+          <div class="w-[90%] sm:w-[200px] h-[280px] rounded-sm">
+            <div class="h-[75%]">
+              <img class="w-full h-full" src="./images/poster.jpeg" alt="Poster">
+            </div>
+            <div class="h-[25%] text-[0.8rem] p-2 pl-3 text-white
+            bg-gradient-to-r from-pink-700 to-purple-900">
+              <h1>Skyline</h1>
+              <p>Location: New York</p>
+              <p>Shooting: 28 Feb, 2025</p>
+            </div>
+          </div>
+
+          <!-- Project card 4 -->
+          <div class="w-[90%] sm:w-[200px] h-[280px] rounded-sm">
+            <div class="h-[75%]">
+              <img class="w-full h-full" src="./images/poster.jpeg" alt="Poster">
+            </div>
+            <div class="h-[25%] text-[0.8rem] p-2 pl-3 text-white
+            bg-gradient-to-r from-pink-700 to-purple-900">
+              <h1>Skyline</h1>
+              <p>Location: New York</p>
+              <p>Shooting: 28 Feb, 2025</p>
+            </div>
+          </div>
+        </div>
+        <div>
+        </div>
+      </div>
+
+      <p class="text-purple-800 underline">View All Projects</p>
+    </div>
+  </section>
+
+  <!-- ________Upcoming Events Section________ -->
+  <section
+    class="h-auto py-10 flex justify-center items-center bg-gradient-to-r from-pink-700 to-purple-900 text-white">
+    <div class="w-[90%] lg:w-[68%] h-[85%] flex flex-col gap-6 md:gap-8">
+      <h1 class="text-2xl sm:text-3xl md:text-4xl font-medium text-center">UPCOMING EVENTS</h1>
+
+      <!-- Event Cards -->
+      <div class="w-full">
+
+        <!-- Event Card 1 -->
+        <div class="w-full flex flex-col sm:flex-row py-4 sm:py-0 sm:h-[80px] border-b border-gray-600">
+          <div class="w-full sm:w-[15%] flex flex-col justify-center items-start text-sm mb-3 sm:mb-0">
+            <div class="flex sm:block">
+              <p class="font-semibold">03 March</p>
+              <p class="ml-2 sm:ml-0 text-gray-300">2018</p>
+            </div>
+          </div>
+
+          <div
+            class="w-full sm:w-[50%] flex flex-col sm:flex-row justify-start sm:justify-center items-start sm:items-center">
+            <div class="w-16 h-16 sm:w-[16%] sm:h-[90%] p-1 sm:p-3 mb-2 sm:mb-0">
+              <img class="w-full h-full object-cover rounded" src="./images/poster.jpeg" alt="Poster">
+            </div>
+            <div class="w-full sm:w-[80%] text-sm pl-0 sm:pl-4">
+              <h3 class="font-semibold text-base sm:text-[0.9rem]">World Singing Festival</h3>
+              <p class="text-gray-300 text-xs sm:text-[0.8rem]">
+                <i class="fas fa-location-dot text-white mr-1"></i>
+                King's Theater - 120 Prince Harry Road, Las Vegas
+              </p>
+            </div>
+          </div>
+
+          <div class="w-full sm:w-[15%] flex flex-col justify-center items-start sm:items-center text-sm mt-3 sm:mt-0">
+            <div class="flex sm:block">
+              <p class="font-bold text-lg sm:text-base">$ 10</p>
+              <p class="ml-2 sm:ml-0 text-gray-300">A ticket</p>
+            </div>
+          </div>
+
+          <div class="w-full sm:w-[20%] flex justify-start sm:justify-end items-center mt-3 sm:mt-0">
+            <button
+              class="bg-white w-full sm:w-[130px] p-2 sm:p-[0.3rem] text-purple-950 rounded-full text-sm sm:text-[0.8rem] text-center font-semibold">
+              BUY TICKET
+            </button>
+          </div>
+        </div>
+
+        <!-- Event Card 2 -->
+        <div class="w-full flex flex-col sm:flex-row py-4 sm:py-0 sm:h-[80px] border-b border-gray-600">
+          <div class="w-full sm:w-[15%] flex flex-col justify-center items-start text-sm mb-3 sm:mb-0">
+            <div class="flex sm:block">
+              <p class="font-semibold">15 April</p>
+              <p class="ml-2 sm:ml-0 text-gray-300">2018</p>
+            </div>
+          </div>
+
+          <div
+            class="w-full sm:w-[50%] flex flex-col sm:flex-row justify-start sm:justify-center items-start sm:items-center">
+            <div class="w-16 h-16 sm:w-[16%] sm:h-[90%] p-1 sm:p-3 mb-2 sm:mb-0">
+              <img class="w-full h-full object-cover rounded" src="./images/poster.jpeg" alt="Poster">
+            </div>
+            <div class="w-full sm:w-[80%] text-sm pl-0 sm:pl-4">
+              <h3 class="font-semibold text-base sm:text-[0.9rem]">Dance Magic International</h3>
+              <p class="text-gray-300 text-xs sm:text-[0.8rem]">
+                <i class="fas fa-location-dot text-white mr-1"></i>
+                Royal Opera House - 45 Broadway, New York
+              </p>
+            </div>
+          </div>
+
+          <div class="w-full sm:w-[15%] flex flex-col justify-center items-start sm:items-center text-sm mt-3 sm:mt-0">
+            <div class="flex sm:block">
+              <p class="font-bold text-lg sm:text-base">$ 25</p>
+              <p class="ml-2 sm:ml-0 text-gray-300">A ticket</p>
+            </div>
+          </div>
+
+          <div class="w-full sm:w-[20%] flex justify-start sm:justify-end items-center mt-3 sm:mt-0">
+            <button
+              class="bg-white w-full sm:w-[130px] p-2 sm:p-[0.3rem] text-purple-950 rounded-full text-sm sm:text-[0.8rem] text-center font-semibold">
+              BUY TICKET
+            </button>
+          </div>
+        </div>
+
+        <!-- Event Card 3 -->
+        <div class="w-full flex flex-col sm:flex-row py-4 sm:py-0 sm:h-[80px] border-b border-gray-600">
+          <div class="w-full sm:w-[15%] flex flex-col justify-center items-start text-sm mb-3 sm:mb-0">
+            <div class="flex sm:block">
+              <p class="font-semibold">22 May</p>
+              <p class="ml-2 sm:ml-0 text-gray-300">2018</p>
+            </div>
+          </div>
+
+          <div
+            class="w-full sm:w-[50%] flex flex-col sm:flex-row justify-start sm:justify-center items-start sm:items-center">
+            <div class="w-16 h-16 sm:w-[16%] sm:h-[90%] p-1 sm:p-3 mb-2 sm:mb-0">
+              <img class="w-full h-full object-cover rounded" src="./images/poster.jpeg" alt="Poster">
+            </div>
+            <div class="w-full sm:w-[80%] text-sm pl-0 sm:pl-4">
+              <h3 class="font-semibold text-base sm:text-[0.9rem]">Magic Show Extravaganza</h3>
+              <p class="text-gray-300 text-xs sm:text-[0.8rem]">
+                <i class="fas fa-location-dot text-white mr-1"></i>
+                Grand Theater - 78 Magic Avenue, Los Angeles
+              </p>
+            </div>
+          </div>
+
+          <div class="w-full sm:w-[15%] flex flex-col justify-center items-start sm:items-center text-sm mt-3 sm:mt-0">
+            <div class="flex sm:block">
+              <p class="font-bold text-lg sm:text-base">$ 15</p>
+              <p class="ml-2 sm:ml-0 text-gray-300">A ticket</p>
+            </div>
+          </div>
+
+          <div class="w-full sm:w-[20%] flex justify-start sm:justify-end items-center mt-3 sm:mt-0">
+            <button
+              class="bg-white w-full sm:w-[130px] p-2 sm:p-[0.3rem] text-purple-950 rounded-full text-sm sm:text-[0.8rem] text-center font-semibold">
+              BUY TICKET
+            </button>
+          </div>
+        </div>
+
+        <!-- Event Card 4 -->
+        <div class="w-full flex flex-col sm:flex-row py-4 sm:py-0 sm:h-[80px]">
+          <div class="w-full sm:w-[15%] flex flex-col justify-center items-start text-sm mb-3 sm:mb-0">
+            <div class="flex sm:block">
+              <p class="font-semibold">10 June</p>
+              <p class="ml-2 sm:ml-0 text-gray-300">2018</p>
+            </div>
+          </div>
+
+          <div
+            class="w-full sm:w-[50%] flex flex-col sm:flex-row justify-start sm:justify-center items-start sm:items-center">
+            <div class="w-16 h-16 sm:w-[16%] sm:h-[90%] p-1 sm:p-3 mb-2 sm:mb-0">
+              <img class="w-full h-full object-cover rounded" src="./images/poster.jpeg" alt="Poster">
+            </div>
+            <div class="w-full sm:w-[80%] text-sm pl-0 sm:pl-4">
+              <h3 class="font-semibold text-base sm:text-[0.9rem]">International Film Festival</h3>
+              <p class="text-gray-300 text-xs sm:text-[0.8rem]">
+                <i class="fas fa-location-dot text-white mr-1"></i>
+                Cineplex Center - 101 Hollywood Blvd, California
+              </p>
+            </div>
+          </div>
+
+          <div class="w-full sm:w-[15%] flex flex-col justify-center items-start sm:items-center text-sm mt-3 sm:mt-0">
+            <div class="flex sm:block">
+              <p class="font-bold text-lg sm:text-base">$ 20</p>
+              <p class="ml-2 sm:ml-0 text-gray-300">A ticket</p>
+            </div>
+          </div>
+
+          <div class="w-full sm:w-[20%] flex justify-start sm:justify-end items-center mt-3 sm:mt-0">
+            <button
+              class="bg-white w-full sm:w-[130px] p-2 sm:p-[0.3rem] text-purple-950 rounded-full text-sm sm:text-[0.8rem] text-center font-semibold">
+              BUY TICKET
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ___________How Works Section__________ -->
+  <section class="w-full h-auto flex items-center justify-center py-10">
+    <div class="h-[75%] w-[70%]">
+      <h1 class="text-2xl sm:text-3xl md:text-4xl font-medium text-center mb-20"><span class="text-pink-800">HOW
+          IT</span> <span class="text-purple-950">WORKS?</span></h1>
+
+      <!-- How Works Cards -->
+      <div class="w-full h-auto flex flex-wrap justify-around items-center">
+
+        <!-- How Works Card 1 -->
+        <div class="w-[150px] h-[200px] flex flex-col items-center justify-start gap-8">
+          <div
+            class="w-20 h-20 rotate-45 bg-gradient-to-r from-pink-600 to-purple-700 flex items-center justify-center">
+            <span class="-rotate-45 text-white font-bold text-lg">01</span>
+          </div>
+          <p class="text-center text-sm font-medium text-gray-700">
+            Register & fill all<br />the required details
+          </p>
+        </div>
+
+        <!-- How Works Card 2 -->
+        <div class="w-[150px] h-[200px] flex flex-col items-center justify-start gap-8">
+          <div
+            class="w-20 h-20 rotate-45 bg-gradient-to-r from-pink-600 to-purple-700 flex items-center justify-center">
+            <span class="-rotate-45 text-white font-bold text-lg">02</span>
+          </div>
+          <p class="text-center text-sm font-medium text-gray-700">
+            Start getting<br />job/project offers
+          </p>
+        </div>
+
+        <!-- How Works Card 3 -->
+        <div class="w-[150px] h-[200px] flex flex-col items-center justify-start gap-8">
+          <div
+            class="w-20 h-20 rotate-45 bg-gradient-to-r from-pink-600 to-purple-700 flex items-center justify-center">
+            <span class="-rotate-45 text-white font-bold text-lg">03</span>
+          </div>
+          <p class="text-center text-sm font-medium text-gray-700">
+            Artist can search<br />jobs/projects/events
+          </p>
+        </div>
+
+        <!-- How Works Card 4 -->
+        <div class="w-[150px] h-[200px] flex flex-col items-center justify-start gap-8">
+          <div
+            class="w-20 h-20 rotate-45 bg-gradient-to-r from-pink-600 to-purple-700 flex items-center justify-center">
+            <span class="-rotate-45 text-white font-bold text-lg">04</span>
+          </div>
+          <p class="text-center text-sm font-medium text-gray-700">
+            Recruiters hire them<br />by seeing portoflio
+          </p>
+        </div>
+      </div>
+      <div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ______________Join Collabid____________ -->
+  <section class="w-full h-auto bg-gradient-to-r from-pink-700 via-pink-600 to-pink-700 py-8 sm:py-12 px-4 sm:px-6">
+    <div class="container lg:w-[80%] mx-auto max-w-6xl">
+      <div class="flex flex-col lg:flex-row items-center justify-between gap-6 md:gap-10">
+
+        <!-- Left text content -->
+        <div class="text-white text-center lg:text-left flex-1">
+          <h2 class="text-2xl sm:text-3xl font-bold leading-tight">
+            JOIN <span class="font-black text-white drop-shadow-lg">COLLABID</span> TODAY!
+          </h2>
+          <p class="text-xs opacity-95 mt-3 max-w-xl lg:max-w-2xl">
+            Enter your email and be the first to know about latest jobs, projects, and events.
+          </p>
+        </div>
+
+        <!-- Right form content -->
+        <div class="flex-1 w-full lg:w-auto max-w-lg lg:max-w-none">
+          <form class="flex flex-col sm:flex-row gap-3 sm:gap-0 w-full">
+            <div class="relative flex-1">
+              <input type="email" placeholder="Enter your email here" required
+                class="w-full px-5 py-3.5 sm:py-3 md:py-4 text-sm rounded-full sm:rounded-l-full sm:rounded-r-none outline-none shadow-lg focus:ring-2 focus:ring-white focus:ring-opacity-70 placeholder-gray-500" />
+              <div class="absolute inset-y-0 right-3 sm:hidden flex items-center">
+                <svg class="w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+              </div>
+            </div>
+
+            <button type="submit"
+              class="px-6 py-3.5 sm:py-3 md:py-4 bg-indigo-900 hover:bg-indigo-800 active:bg-indigo-900 text-white text-sm font-semibold rounded-full sm:rounded-r-full sm:rounded-l-none shadow-lg hover:shadow-xl transition-all duration-300 whitespace-nowrap transform hover:-translate-y-0.5 active:translate-y-0">
+              SUBSCRIBE
+            </button>
+          </form>
+
+          <p class="text-xs text-white text-opacity-80 mt-3 text-center sm:text-left italic">
+            We respect your privacy. Unsubscribe at any time.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- _____________Footer_______________ -->
+  <footer class="bg-indigo-950 text-gray-300 pt-10">
+
+    <div class="max-w-6xl mx-auto px-4 text-center space-y-6">
+
+      <!-- Phone + Logo + Email -->
+      <div class="w-[70%] lg:w-[50%] mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+        <div>
+          <p class="text-pink-500 text-sm font-semibold">PHONE</p>
+          <p class="text-white">1-800-123-4567</p>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <div
+            class="w-10 h-10 rounded-full bg-gradient-to-r from-pink-600 to-purple-600 flex items-center justify-center text-white font-bold">
+            C
+          </div>
+          <span class="text-xl font-semibold text-white bruno">Colla<span class="text-pink-500">bid</span></span>
+        </div>
+
+        <div>
+          <p class="text-pink-500 text-sm font-semibold">EMAIL</p>
+          <p class="text-white">info@email.com</p>
+        </div>
+      </div>
+
+      <!-- Description -->
+      <p class="text-sm max-w-3xl mx-auto text-gray-400">
+        Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry’s
+        standard dummy text ever since the 1500s, when an unknown printer took a galley.
+      </p>
+
+      <!-- Links -->
+      <ul class="flex flex-wrap justify-center gap-6 text-xs text-gray-400">
+        <li class="hover:text-white cursor-pointer underline">ABOUT</li>
+        <li class="hover:text-white cursor-pointer underline">HOW IT WORKS</li>
+        <li class="hover:text-white cursor-pointer underline">JOBS</li>
+        <li class="hover:text-white cursor-pointer underline">CAREERS</li>
+        <li class="hover:text-white cursor-pointer underline">PROJECTS</li>
+        <li class="hover:text-white cursor-pointer underline">EVENTS</li>
+        <li class="hover:text-white cursor-pointer underline">CONTACT</li>
+        <li class="hover:text-white cursor-pointer underline">SITE MAP</li>
+      </ul>
+
+      <!-- Social icons -->
+      <div class="flex justify-center gap-3 pt-4">
+        <div class="w-9 h-9 bg-pink-600 text-white flex items-center justify-center">
+          <i class="fa-brands fa-vimeo-v"></i>
+        </div>
+        <div class="w-9 h-9 bg-pink-600 text-white flex items-center justify-center">
+          <i class="fa-brands fa-facebook-f"></i>
+        </div>
+        <div class="w-9 h-9 bg-pink-600 text-white flex items-center justify-center">
+          <i class="fa-brands fa-twitter"></i>
+        </div>
+        <div class="w-9 h-9 bg-pink-600 text-white flex items-center justify-center">
+          <i class="fa-brands fa-instagram"></i>
+        </div>
+        <div class="w-9 h-9 bg-pink-600 text-white flex items-center justify-center">
+          <i class="fa-brands fa-youtube"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="mt-10 bg-indigo-900 py-4 text-center text-sm text-gray-400">
+      Collabid © 2018. All rights reserved.
+    </div>
+
+  </footer>
+
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
